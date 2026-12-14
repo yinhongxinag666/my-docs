@@ -6,4 +6,4 @@
 - 站点配置：`mkdocs.yml`
 - 自动部署工作流：`.github/workflows/deploy.yml`
 - 部署分支：`gh-pages`（由工作流自动生成，不手工编辑）
-- 网站地址：https://yinhongxiang111.github.io/my-docs/
+- 网站地址：https://yinhongxinag666.github.io/my-docs/
